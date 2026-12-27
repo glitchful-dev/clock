@@ -8,9 +8,9 @@ Open `public/index.html`, or run it the way it is served in production:
 docker build -t clock . && docker run --rm -p 8080:8080 clock
 ```
 
-Deployed as an OCI image: a push to `main` builds this repo's `Dockerfile` and pushes
-`ghcr.io/glitchful-dev/site-clock`. The run summary prints the reference, which
-`glitchful-dev/home-lab` pins to deploy it. Nothing here knows about the cluster.
+Deployed as an OCI image: a push to `main` builds this repo's `Dockerfile` and pushes it to a
+private registry. The run summary prints the version, which `glitchful-dev/cloud-lab` pins to
+deploy it.
 
 ## Use
 
