@@ -16,12 +16,9 @@ FROM ghcr.io/static-web-server/static-web-server:2@sha256:2c1a7c3e0feaea58593074
 LABEL org.opencontainers.image.source="https://github.com/glitchful-dev/clock"
 
 COPY --from=assets /src/dist /public
+COPY sws.toml /sws.toml
 
 USER 65534
 EXPOSE 8080
 
-CMD ["--root", "/public", \
-     "--port", "8080", \
-     "--compression-static", "true", \
-     "--cache-control-headers", "true", \
-     "--cors-allow-origins", "*"]
+CMD ["--config-file", "/sws.toml"]
