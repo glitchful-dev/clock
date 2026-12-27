@@ -23,4 +23,5 @@ EXPOSE 8080
 CMD ["--root", "/public", \
      "--port", "8080", \
      "--compression-static", "true", \
-     "--cache-control-headers", "true"]
+     "--cache-control-headers", "true", \
+     "--cors-allow-origins", "*"]
